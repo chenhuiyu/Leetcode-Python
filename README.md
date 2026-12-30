@@ -1,4 +1,10 @@
-<<<<<<< HEAD
+# LeetCode-Python — 刷题实录
+
+[![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/Leetcode-Python)](https://github.com/chenhuiyu/Leetcode-Python/commits)
+[![Stars](https://img.shields.io/github/stars/chenhuiyu/Leetcode-Python?style=flat)](https://github.com/chenhuiyu/Leetcode-Python/stargazers)
+
+Python 题解与思路笔记，按题号索引。刷题背景：为大厂面试系统刷过 500+ 题。
+
 ### LeetCode刷题实录
 -   [1. 两数之和.md](https://github.com/chenhuiyu/Leetcode-Python/blob/main/1. 两数之和.md)
 
@@ -63,7 +69,7 @@
 -   [958. 二叉树的完全性检验.md](https://github.com/chenhuiyu/Leetcode-Python/blob/main/958. 二叉树的完全性检验.md)
 
 -   [977. 有序数组的平方.md](https://github.com/chenhuiyu/Leetcode-Python/blob/main/977. 有序数组的平方.md)
-=======
+
 -   [1. 两数之和.md](https://github.com/chenhuiyu/Leetcode-Python/blob/main/1.%20两数之和.md)
 
 -   [14. 最长公共前缀.md](https://github.com/chenhuiyu/Leetcode-Python/blob/main/14.%20最长公共前缀.md)
@@ -127,5 +133,3 @@
 -   [977. 有序数组的平方.md](https://github.com/chenhuiyu/Leetcode-Python/blob/main/977.%20有序数组的平方.md)
 
 -   [1448. 统计二叉树中好节点的数目.md](https://github.com/chenhuiyu/Leetcode-Python/blob/main/1448.%20统计二叉树中好节点的数目.md)
->>>>>>> b6d9777ffac8cac1b33ce7a428a5a631459e2f5d
-

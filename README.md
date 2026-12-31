@@ -23,3 +23,7 @@ Python 题解与思路笔记，按解题方法索引。刷题背景：为大厂�
 | 字符串与栈 | [14. 最长公共前缀](14.%20最长公共前缀.md) · [20. 有效的括号](20.%20有效的括号.md) · [38. 外观数列](38.%20外观数列.md) |
 
 第 167 题链接到原题，其余链接指向本仓库笔记。机器学习题见 [Deep-ML](https://github.com/chenhuiyu/deep-ml)。
+
+---
+
+[Project map · 项目地图](https://github.com/chenhuiyu/chenhuiyu.github.io#项目地图--project-map) · [ML exercises](https://github.com/chenhuiyu/deep-ml) · [LLM quiz](https://github.com/chenhuiyu/llm-quiz)
